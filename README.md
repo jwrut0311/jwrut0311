@@ -1,16 +1,24 @@
-## Hi there 👋
+### Jeremy W. Rutledge | Cybersecurity & GRC
+**U.S. Marine Corps Veteran (0311) • ISC2 Certified in Cybersecurity (CC) • B.S. Cybersecurity Student (Bellevue University)**
 
-<!--
-**jwrut0311/jwrut0311** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Transitioning from precision manufacturing and quality assurance into Information System Security Officer (ISSO) and Governance, Risk, and Compliance (GRC) roles. Focused on NIST RMF alignment, system hardening, and automating compliance evidence collection.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Credentials & Education
+* **ISC2 Certified in Cybersecurity (CC)** & **ISC2 Risk Management Certificate**
+* **B.S. in Cybersecurity (In Progress)** — Bellevue University *(NSA/DHS CAE-CDE)*
+* **CompTIA Security+ (SY0-801)** — In Progress *(Target: Fall 2027)*
+
+---
+
+#### Core Focus Areas & Lab Stack
+* **Frameworks & Standards:** NIST SP 800-53, NIST RMF, CIS Benchmarks, POA&M Tracking
+* **Operating Systems & Virtualization:** Windows 11 Pro, Hyper-V, Ubuntu Linux (WSL2)
+* **Security & Auditing Tools:** Nessus, Nmap, Lynis, UFW
+* **Scripting & Automation:** Python 3, PowerShell 7, Git / GitHub
+
+---
+
+#### Featured Lab Automation Projects
+* **[local-password-policy-auditor](https://github.com/jwrut0311/local-password-policy-auditor)** — PowerShell 7 + Python utility that audits local Windows accounts against a 120-day authenticator policy (NIST SP 800-53 IA-5 / AC-2) and exports non-compliant accounts to a POA&M-ready CSV.
