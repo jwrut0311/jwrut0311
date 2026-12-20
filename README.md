@@ -22,3 +22,5 @@ Transitioning from precision manufacturing and quality assurance into Informatio
 
 #### Featured Lab Automation Projects
 * **[local-password-policy-auditor](https://github.com/jwrut0311/local-password-policy-auditor)** — PowerShell 7 + Python utility that audits local Windows accounts against a 120-day authenticator policy (NIST SP 800-53 IA-5 / AC-2) and exports non-compliant accounts to a POA&M-ready CSV.
+* **[windows-security-baseline-auditor](https://github.com/jwrut0311/windows-security-baseline-auditor)** — PowerShell 7 + Python utility auditing Windows local security baseline controls (NIST SP 800-53 SC-7, CM-6, CM-7, AC-2) and generating POA&M findings.
+* **[NIST-cp-backup-auditor](https://github.com/jwrut0311/NIST-cp-backup-auditor)** — PowerShell 7 + Python utility mapping Windows backup and recovery telemetry to NIST SP 800-53 CP-9/CP-10, exporting POA&M-ready CSV findings with `pytest` coverage.
